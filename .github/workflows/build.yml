@@ -1,0 +1,32 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Compile every plain-Java project
+        run: |
+          for d in projects/*/src; do
+            if ls "$d"/*.java >/dev/null 2>&1; then
+              echo "Compiling $d"
+              mkdir -p "out/$d"
+              javac -d "out/$d" "$d"/*.java
+            fi
+          done
+
+      - name: Compile lesson examples
+        run: |
+          mkdir -p out/examples
+          javac -d out/examples lessons/examples/*.java

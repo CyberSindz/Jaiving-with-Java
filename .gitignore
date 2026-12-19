@@ -1,0 +1,13 @@
+# Compiled output
+out/
+bin/
+*.class
+
+# Data the app creates when you run it
+tasks.txt
+
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
