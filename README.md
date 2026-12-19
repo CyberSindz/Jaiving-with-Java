@@ -195,4 +195,4 @@ I'm Chipo Mnisi, an aspiring software developer learning Java by building one pr
 
 - GitHub: [@CyberSindz](https://github.com/CyberSindz)
 - LinkedIn: [linkedin.com/in/chipo-mnisi](https://www.linkedin.com/in/chipo-mnisi)
-- Email: [sinidlemnisi8@gmail.com](mailto:sinidlemnisi8@gmail.com)
+- Email: [sinidlemnisi8@gmail.com](mailto:sindilemnisi8@gmail.com)
