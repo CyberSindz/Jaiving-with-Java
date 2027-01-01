@@ -16,7 +16,7 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Compile every plain-Java project
+      - name: Compile projects that keep their code in src/
         run: |
           for d in projects/*/src; do
             if ls "$d"/*.java >/dev/null 2>&1; then
@@ -26,7 +26,14 @@ jobs:
             fi
           done
 
-      - name: Compile lesson examples
+      - name: Compile single-file projects (code next to the README)
         run: |
-          mkdir -p out/examples
-          javac -d out/examples lessons/examples/*.java
+          for d in projects/*/; do
+            if ls "$d"*.java >/dev/null 2>&1; then
+              echo "Compiling $d"
+              mkdir -p "out/$d"
+              javac -d "out/$d" "$d"*.java
+            fi
+          done
+
+    
