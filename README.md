@@ -3,7 +3,7 @@
 *It's December. Instead of partying hard, I'm jaiving with Java.*
 
 ![Java](https://img.shields.io/badge/Java-17%2B-orange)
-![Projects](https://img.shields.io/badge/projects-1%20of%206-ff69b4)
+![Projects](https://img.shields.io/badge/projects-3%20of%206-ff69b4)
 ![Status](https://img.shields.io/badge/challenge-in%20progress-blue)
 [![Build](https://github.com/CyberSindz/Jaiving-with-Java/actions/workflows/build.yml/badge.svg)](https://github.com/CyberSindz/Jaiving-with-Java/actions)
 
@@ -22,9 +22,9 @@ Hi, I'm **Chipo Mnisi**. This repository is where I learn Java in public.
 
 | # | Project | What it is | New skills | Target | Status | Branch |
 |---|---|---|---|---|---|---|
-| 01 | **TaskMaster** | Swing to-do manager with priorities, filters and auto-save | Swing, lambdas, streams, records, MVC-style design | 15–19 Dec 2026 | ✅ Done | [`main`](projects/01-taskmaster) |
-| 02 | **ExpenseTracker** | Swing app to log income/expenses and see totals by category | `JTable` + table models, `LocalDate`, `BigDecimal`, CSV files | 30 Dec 2026 | 📝 Planned | [`project/02-expense-tracker`](https://github.com/CyberSindz/Jaiving-with-Java/tree/project/02-expense-tracker) |
-| 03 | **Snake** | Classic Snake game in Swing | game loop with `Timer`, key bindings, custom painting, grid logic | 8 Jan 2027 | 📝 Planned | [`project/03-snake`](https://github.com/CyberSindz/Jaiving-with-Java/tree/project/03-snake) |
+| 01 | **TaskMaster** | Swing to-do manager with priorities, filters and auto-save | Swing, lambdas, streams, records, MVC-style design | 15–19 Dec 2026 | ✅ Done | [`project/01-taskmaster`](https://github.com/CyberSindz/Jaiving-with-Java/tree/project/01-taskmaster) |
+| 02 | **ExpenseTracker** | Swing app to log income/expenses and see totals by category | `JTable` + table models, `LocalDate`, `BigDecimal`, CSV files | 30 Dec 2026 | ✅ Done | [`project/02-expense-tracker`](https://github.com/CyberSindz/Jaiving-with-Java/tree/project/02-expense-tracker) |
+| 03 | **Snake** | Classic Snake game in Swing | game loop with `Timer`, key bindings, custom painting, grid logic | 8 Jan 2027 | ✅ Done | [`project/03-snake`](https://github.com/CyberSindz/Jaiving-with-Java/tree/project/03-snake) |
 | 04 | **Inventory Manager** | Console app with a tested core, built with Maven | Maven, JUnit 5, interfaces and polymorphism, GitHub Actions | 16 Jan 2027 | 📝 Planned | [`project/04-inventory-manager`](https://github.com/CyberSindz/Jaiving-with-Java/tree/project/04-inventory-manager) |
 | 05 | **Notes API** | A small REST API for notes (create, read, update, delete) | HTTP and REST, JSON, routing (Javalin or Spring Boot) | 24 Jan 2027 | 📝 Planned | [`project/05-notes-api`](https://github.com/CyberSindz/Jaiving-with-Java/tree/project/05-notes-api) |
 | 06 | **TaskMaster Pro** (capstone) | TaskMaster rebuilt as a REST API + SQLite database + Swing client | JDBC and SQL, `HttpClient`, `SwingWorker`, layered architecture | 31 Jan 2027 | 📝 Planned | [`project/06-taskmaster-pro`](https://github.com/CyberSindz/Jaiving-with-Java/tree/project/06-taskmaster-pro) |
@@ -114,7 +114,7 @@ Jaiving-with-Java/
 ├── lessons/                     written lessons and runnable examples
 ├── templates/                   README template used by every project
 └── projects/
-    ├── 01-taskmaster/           on main
+    ├── 01-taskmaster/           on branch project/01-taskmaster (also kept on main as the showcase)
     ├── 02-expense-tracker/      on branch project/02-expense-tracker
     ├── 03-snake/                on branch project/03-snake
     ├── 04-inventory-manager/    on branch project/04-inventory-manager
@@ -123,7 +123,7 @@ Jaiving-with-Java/
 ```
 
 **Branching model**
-- `main` always contains working code and this hub README.
+- `main` always contains working code, this hub README and the finished TaskMaster as the showcase.
 - Work is planned with GitHub **milestones** (one per project, with a due date) and **issues**, and shipped through pull requests that say `Closes #N`. Details in [docs/GITHUB_GUIDE.md](docs/GITHUB_GUIDE.md).
 - Each project is built on its own branch named `project/NN-name`, containing `projects/NN-name/` with its **own README**, source, screenshots and tests.
 - Small changes inside a project use short-lived branches off the project branch (for example `feature/add-sorting`) and are merged back with a pull request.
@@ -133,21 +133,27 @@ Every project README follows the same [template](templates/PROJECT_README_TEMPLA
 
 ---
 
+## How to read the code
+
+Projects 02 and 03 are **one commented file each**, so they are easy to study from top to bottom. Every comment says *what* is happening in plain words and ends with the class or method used (for example `-> Javadoc: LocalDate.parse`), so I can look it up in the [Java 21 Javadoc](https://docs.oracle.com/en/java/javase/21/docs/api/) and study it properly.
+
+---
+
 ## Skills map (fills in as projects are finished)
 
 | Skill | 01 | 02 | 03 | 04 | 05 | 06 |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| OOP, encapsulation, records, enums | ✅ | 📝 | 📝 | 📝 | 📝 | 📝 |
-| Lambdas, method references, streams | ✅ | 📝 | | | 📝 | 📝 |
-| Swing GUI | ✅ | 📝 | 📝 | | | 📝 |
-| Custom painting and game loop | | | 📝 | | | |
-| `java.time` and `BigDecimal` | | 📝 | | | | |
-| File I/O | ✅ | 📝 | 📝 | | | |
+| OOP, encapsulation, records, enums | ✅ | ✅ | ✅ | 📝 | 📝 | 📝 |
+| Lambdas, method references, streams | ✅ | ✅ | | | 📝 | 📝 |
+| Swing GUI | ✅ | ✅ | ✅ | | | 📝 |
+| Custom painting and game loop | | | ✅ | | | |
+| `java.time` and `BigDecimal` | | ✅ | | | | |
+| File I/O | ✅ | ✅ | ✅ | | | |
 | Maven and unit testing (JUnit 5) | | | | 📝 | 📝 | 📝 |
 | CI (GitHub Actions) | | | | 📝 | | 📝 |
 | REST and JSON | | | | | 📝 | 📝 |
 | SQL and JDBC | | | | | | 📝 |
-| Concurrency (`SwingWorker`, `Timer`) | ✅ | | 📝 | | | 📝 |
+| Concurrency (`SwingWorker`, `Timer`) | ✅ | | ✅ | | | 📝 |
 
 ---
 
@@ -159,8 +165,8 @@ Each project comes with a lesson that explains the new ideas using that project'
 |---|---|
 | [01 · Core Java through TaskMaster](lessons/01-core-java-through-taskmaster.md) | ✅ |
 | [02 · Swing deep dive](lessons/02-swing-deep-dive.md) | ✅ |
-| 03 · Tables, dates and money | 📝 with project 02 |
-| 04 · Custom painting and game loops | 📝 with project 03 |
+| 03 · Tables, dates and money | ✅ explained in the comments of [`ExpenseTracker.java`](projects/02-expense-tracker/ExpenseTracker.java) |
+| 04 · Custom painting and game loops | ✅ explained in the comments of [`Snake.java`](projects/03-snake/Snake.java) |
 | 05 · Maven and testing | 📝 with project 04 |
 | 06 · HTTP and REST | 📝 with project 05 |
 | 07 · SQL, JDBC and layered design | 📝 with project 06 |
@@ -185,6 +191,7 @@ mkdir -p out && javac -d out src/*.java && java -cp out TaskMasterApp
 | Date | What I did | What I learned |
 |---|---|---|
 | 15–19 Dec 2026 | Built TaskMaster, wrote lessons 01 and 02 | Swing is event-driven and single-threaded (the EDT). Records make invalid data impossible. |
+| 1 Jan 2027 | Built ExpenseTracker and Snake as single, commented files | A `JTable` needs a table model. `BigDecimal` is for money. A game loop is a `Timer` plus `repaint()`. Key bindings connect keys to lambdas. |
 | | | |
 
 ---
@@ -195,4 +202,4 @@ I'm Chipo Mnisi, an aspiring software developer learning Java by building one pr
 
 - GitHub: [@CyberSindz](https://github.com/CyberSindz)
 - LinkedIn: [linkedin.com/in/chipo-mnisi](https://www.linkedin.com/in/chipo-mnisi)
-- Email: [sinidlemnisi8@gmail.com](mailto:sindilemnisi8@gmail.com)
+- Email: [sinidlemnisi8@gmail.com](mailto:sinidlemnisi8@gmail.com)
